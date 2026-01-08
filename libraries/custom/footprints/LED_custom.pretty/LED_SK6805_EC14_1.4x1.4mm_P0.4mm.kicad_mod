@@ -1,0 +1,223 @@
+(footprint "LED_SK6805_EC14_1.4x1.4mm_P0.4mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "https://www.normandled.com/upload/202110/SK6805-EC14%20LED%20Datasheet.pdf")
+	(tags "SK6805, RGB, LED")
+	(property "Reference" "REF**"
+		(at 0.5 -1.6 0)
+		(layer "F.SilkS")
+		(uuid "78a7b02d-e094-4d71-85b4-adb0cba243a7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED_SK6805_1.4x1.4mm_P0.4mm"
+		(at 0 1.7 0)
+		(layer "F.Fab")
+		(uuid "b0218bd1-cab6-4de3-9fd5-3c5cfdef0d29")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b72365fe-c6bd-4050-856f-8c95b093d1c2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3a51523b-680c-425f-9c72-952669c36ba7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.9 -0.9)
+		(end 0.8 -0.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "42a35b0f-f84f-40f8-944a-1e6390f83bbd")
+	)
+	(fp_line
+		(start -0.9 0)
+		(end -0.9 -0.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9160e148-fbe4-4298-a6c7-ee853503f329")
+	)
+	(fp_line
+		(start -0.8 0.9)
+		(end 0.8 0.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f3875eed-8c5b-41c6-a2a6-b1564c0801dd")
+	)
+	(fp_line
+		(start -0.9 -0.9)
+		(end -0.9 0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6b9245a0-c249-467c-968d-5398ccba3e25")
+	)
+	(fp_line
+		(start -0.9 0.9)
+		(end 0.9 0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1c66e0bd-043b-4498-9d48-e64db8055353")
+	)
+	(fp_line
+		(start 0.9 -0.9)
+		(end -0.9 -0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7e8accfb-6c25-479a-bc6a-322062bbcdd6")
+	)
+	(fp_line
+		(start 0.9 0.9)
+		(end 0.9 -0.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ccf66abd-6422-4b01-88f6-7f285c0abb9f")
+	)
+	(fp_line
+		(start -0.7 -0.7)
+		(end -0.7 0.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "659ece77-9237-4f53-a40c-ecae89410782")
+	)
+	(fp_line
+		(start -0.7 0.7)
+		(end 0.7 0.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1c434d35-8dc9-4e08-ad23-52905bc7328c")
+	)
+	(fp_line
+		(start 0.7 -0.7)
+		(end -0.7 -0.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f4bc7b6c-1f97-4216-a74d-ae332cd1d8d8")
+	)
+	(fp_line
+		(start 0.7 0.7)
+		(end 0.7 -0.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ac1d662d-e8b8-46bd-9e43-a064989b4ed3")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0.2 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b1c79c7d-d065-4bf8-b23b-ab4f7ab8685f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.4 -1.6 0)
+		(layer "F.Fab")
+		(uuid "3d79084b-3496-4837-8ef4-6aa95c6a7b83")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.45 -0.45)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "a2878bce-3a90-4c66-9c0e-7fffb7e09bc0")
+	)
+	(pad "2" smd rect
+		(at -0.45 0.45)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "920e8f3c-48bd-41aa-b880-c3d23933e6dc")
+	)
+	(pad "3" smd rect
+		(at 0.45 0.45)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3014bdea-320f-4eb9-b161-3f8500fd2d01")
+	)
+	(pad "4" smd rect
+		(at 0.45 -0.45)
+		(size 0.5 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d329734e-e91b-42f9-833a-3e675f17841d")
+	)
+	(embedded_fonts no)
+	(model "${KISYS3DMOD}/LED_SMD.3dshapes/LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 0.28 0.28 0.28)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

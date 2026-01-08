@@ -1,0 +1,1089 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "e63e39d7-6ac0-4ffd-8aa3-1841a4541b55")
+	(paper "A4")
+	(title_block
+		(title "NRF54L15 Arduino")
+		(date "2025-11-18")
+		(rev "A")
+		(company "Tomislav Milkovic")
+		(comment 1 "tomislav.milkovic95@gmail.com")
+	)
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 139.7 77.47) (xy 147.32 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0165d9be-1c12-4009-b273-2f38884d204c")
+	)
+	(wire
+		(pts
+			(xy 193.04 71.12) (xy 200.66 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d77c5f8-a8eb-4afc-8a70-ccdf758a4a13")
+	)
+	(wire
+		(pts
+			(xy 193.04 114.3) (xy 200.66 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e6af29c-0a1a-4504-9175-cb4d97365fb4")
+	)
+	(wire
+		(pts
+			(xy 139.7 104.14) (xy 147.32 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "179144ac-c196-49f3-93d6-663223cb0203")
+	)
+	(wire
+		(pts
+			(xy 193.04 119.38) (xy 200.66 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1df93ec9-8f77-4e40-b9df-6e4fa5ce7eb6")
+	)
+	(wire
+		(pts
+			(xy 193.04 111.76) (xy 200.66 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "222cac13-1162-4f6b-a0fa-ef81395d62d7")
+	)
+	(wire
+		(pts
+			(xy 193.04 116.84) (xy 200.66 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d3d67af-ec3a-4316-99e3-5051201f2c79")
+	)
+	(wire
+		(pts
+			(xy 193.04 99.06) (xy 200.66 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "371bb29d-910e-4927-a56a-fa0dd7a9df5e")
+	)
+	(wire
+		(pts
+			(xy 193.04 93.98) (xy 200.66 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39a05c35-a8a8-4b70-ac1f-3dba92e31153")
+	)
+	(wire
+		(pts
+			(xy 193.04 73.66) (xy 200.66 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4472385f-1ebb-4bdd-bf54-f1696bd47771")
+	)
+	(wire
+		(pts
+			(xy 193.04 124.46) (xy 200.66 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56e8ea84-928b-4d03-bc00-3a2532145e0b")
+	)
+	(wire
+		(pts
+			(xy 193.04 78.74) (xy 200.66 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ef2ea71-c7cf-429d-b8c5-1b68b77a9aa3")
+	)
+	(wire
+		(pts
+			(xy 193.04 86.36) (xy 200.66 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a2e51da-11ca-4fbd-be2f-7b92b9ff5bff")
+	)
+	(wire
+		(pts
+			(xy 139.7 80.01) (xy 147.32 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7458893c-3fff-4a51-98ee-8f08f820415e")
+	)
+	(wire
+		(pts
+			(xy 193.04 68.58) (xy 200.66 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "759a4241-6d06-4c9f-8205-c608a027b6e8")
+	)
+	(wire
+		(pts
+			(xy 193.04 109.22) (xy 200.66 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a2d7989-2a00-4ccb-ae7b-1b49f1ceecf6")
+	)
+	(wire
+		(pts
+			(xy 139.7 82.55) (xy 147.32 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83c1e55a-9746-4cd7-8a68-fe2b2b198ac7")
+	)
+	(wire
+		(pts
+			(xy 193.04 101.6) (xy 200.66 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86e9def8-27d8-48e3-9e8e-a7813096edf2")
+	)
+	(wire
+		(pts
+			(xy 193.04 106.68) (xy 200.66 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "877bfd93-8b78-44de-a682-61570ceda73f")
+	)
+	(wire
+		(pts
+			(xy 193.04 81.28) (xy 200.66 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "946679a7-55cb-4c6f-b555-b2165dca6911")
+	)
+	(wire
+		(pts
+			(xy 93.98 93.98) (xy 101.6 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99eceb32-c89c-4e2d-bfb9-30316b27becc")
+	)
+	(wire
+		(pts
+			(xy 193.04 60.96) (xy 200.66 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c8c29bd-5711-405f-940a-960df97c2a04")
+	)
+	(wire
+		(pts
+			(xy 193.04 104.14) (xy 200.66 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ca6b62b-9c68-4821-a356-300c3b61eac4")
+	)
+	(wire
+		(pts
+			(xy 93.98 91.44) (xy 101.6 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b473dbf2-b5f6-4128-a96b-42d196bb6dd0")
+	)
+	(wire
+		(pts
+			(xy 193.04 76.2) (xy 200.66 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb7a023f-060b-4e70-9521-e7ab1ae4f8ad")
+	)
+	(wire
+		(pts
+			(xy 193.04 63.5) (xy 200.66 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d682fde7-f925-4d1d-a59d-b3e0ce5a75cf")
+	)
+	(wire
+		(pts
+			(xy 193.04 96.52) (xy 200.66 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dad48934-cb78-4ac1-8abf-d4ce8e385baa")
+	)
+	(wire
+		(pts
+			(xy 139.7 106.68) (xy 147.32 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e76977d3-9696-41ff-b9c5-8cfa3804796d")
+	)
+	(wire
+		(pts
+			(xy 193.04 88.9) (xy 200.66 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edfb073d-4089-45ea-b5d1-2d9b8c38808f")
+	)
+	(wire
+		(pts
+			(xy 193.04 91.44) (xy 200.66 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f31186dd-b555-4a2c-9e7e-95c6716c7416")
+	)
+	(sheet
+		(at 58.42 58.42)
+		(size 35.56 68.58)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 231 155 1.0000)
+		)
+		(uuid "1579d150-650a-4cf6-9a4e-90c43c67bc20")
+		(property "Sheetname" "Power supply"
+			(at 58.42 57.7084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_supply.kicad_sch"
+			(at 58.42 127.5846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CONN_USB_D+" input
+			(at 93.98 91.44 0)
+			(uuid "31e6a44f-140a-47b0-9f20-6bffd96cb24e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "CONN_USB_D-" input
+			(at 93.98 93.98 0)
+			(uuid "f143096d-e2e4-4829-8fae-7dff4d8b7352")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "nrf54l15_arduino"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 147.32 58.42)
+		(size 45.72 68.58)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 231 155 1.0000)
+		)
+		(uuid "565ec6a3-c9e0-41c0-a45d-ec6935e22fcc")
+		(property "Sheetname" "MCU"
+			(at 147.32 57.7084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 147.32 127.5846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "D13" input
+			(at 193.04 119.38 0)
+			(uuid "70b5b3f3-10c2-4aaa-9aac-6093f78dda33")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "A5{slash}SCL" input
+			(at 193.04 81.28 0)
+			(uuid "ee9424f7-f19c-4b72-ac93-fba1ba6b5e00")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "A0" input
+			(at 193.04 68.58 0)
+			(uuid "d117eb72-3001-4466-ba8f-efeb294c6eb2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MCU_DEBUG_SWDIO" input
+			(at 147.32 77.47 180)
+			(uuid "d10d3f68-0516-4b94-ade7-cb5c806c624e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{PIN_HEADER_RESET}" input
+			(at 193.04 124.46 0)
+			(uuid "a69f47cc-15bf-447c-8015-e8e2bfebd7c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "A4{slash}SDA" input
+			(at 193.04 78.74 0)
+			(uuid "a293ced6-b163-46e1-b537-17dfb3f2e36b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "*D3" input
+			(at 193.04 93.98 0)
+			(uuid "f585bdfc-c50f-4af2-93b3-8188c4faec7b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "A1" input
+			(at 193.04 71.12 0)
+			(uuid "d7c739fb-8239-4942-a8ca-e92e36b8fa71")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IOREF" input
+			(at 193.04 63.5 0)
+			(uuid "2a41133a-4518-4a1b-9b6c-1418e2e3db1d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "*D10" input
+			(at 193.04 111.76 0)
+			(uuid "17e6a5d4-2db3-411d-b26f-ee7a55abfbeb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "*D11" input
+			(at 193.04 114.3 0)
+			(uuid "72d64f7a-9704-4854-84a9-220b7f6c9309")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D12" input
+			(at 193.04 116.84 0)
+			(uuid "79dfbc08-599c-42c1-92d3-b07b58043bdb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D0{slash}RX" input
+			(at 193.04 86.36 0)
+			(uuid "365e2ae4-0a30-4509-828d-85d9e3e83def")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D8" input
+			(at 193.04 106.68 0)
+			(uuid "17dae52f-31cf-481f-a5d7-a30f168dcf7a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "*D6" input
+			(at 193.04 101.6 0)
+			(uuid "1ed2b020-551d-4acc-83ea-cac58d9c2aa6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "AREF" input
+			(at 193.04 60.96 0)
+			(uuid "10e0a47f-c2ae-4d2d-8df7-e5b0b19fc4e7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{MCU_DEBUG_RESET}" input
+			(at 147.32 82.55 180)
+			(uuid "405a0c48-c75a-4e08-9b38-bca7a22a14aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "A2" input
+			(at 193.04 73.66 0)
+			(uuid "399cc954-cc0d-44f5-bc30-ee290969e202")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D4" input
+			(at 193.04 96.52 0)
+			(uuid "b60e7bbe-641a-40ad-a81d-7cb188d44bcb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "*D5" input
+			(at 193.04 99.06 0)
+			(uuid "a18ccd66-4970-4f31-a386-cf3354ce7c67")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D2" input
+			(at 193.04 91.44 0)
+			(uuid "a33a29bb-8cd4-469e-9c4e-598ee2bfe229")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "A3" input
+			(at 193.04 76.2 0)
+			(uuid "f0a8634c-71e5-4896-893b-3b6a8b4aa55c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MCU_DEBUG_SWDCLK" input
+			(at 147.32 80.01 180)
+			(uuid "5d999384-5a02-4be5-91a0-e28aad9109ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "*D9" input
+			(at 193.04 109.22 0)
+			(uuid "dddc3390-da02-4419-9894-1525992b9985")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D1{slash}TX" input
+			(at 193.04 88.9 0)
+			(uuid "8c38a47f-d954-4e75-af2d-f25a55480496")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "D7" input
+			(at 193.04 104.14 0)
+			(uuid "ae755266-af52-4890-ab8c-d3b8b583ec43")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MCU_DEBUG_UART_RX" input
+			(at 147.32 104.14 180)
+			(uuid "121cc006-1383-4770-a1e0-62007195022b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MCU_DEBUG_UART_TX" input
+			(at 147.32 106.68 180)
+			(uuid "d9a11867-4916-4bcb-9d25-68ae82f31262")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "nrf54l15_arduino"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 58.42)
+		(size 38.1 68.58)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 231 155 1.0000)
+		)
+		(uuid "5d8987a8-9036-41d6-9351-10a7d978f883")
+		(property "Sheetname" "Debugger"
+			(at 101.6 57.7084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "debugger.kicad_sch"
+			(at 101.6 127.5846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "DEBUG_USB_D+" input
+			(at 101.6 91.44 180)
+			(uuid "8e712b05-67b4-486e-8fb1-9365c74753a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DEBUG_USB_D-" input
+			(at 101.6 93.98 180)
+			(uuid "82dcb637-0b38-4a6c-a143-34945bd76391")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DEBUG_UART_TX" input
+			(at 139.7 104.14 0)
+			(uuid "eff4959e-07d6-4afb-97fc-2e8120038f40")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DEBUG_UART_RX" input
+			(at 139.7 106.68 0)
+			(uuid "de8f6708-35d8-4aa6-bdbb-f879e006bd2c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DEBUG_SWDIO" input
+			(at 139.7 77.47 0)
+			(uuid "72277fe6-4ab1-4ad3-95a4-a86b3c280a32")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "DEBUG_SWDCLK" input
+			(at 139.7 80.01 0)
+			(uuid "b187fd1a-434f-4109-88be-02e177e269d0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{DEBUG_RESET}" input
+			(at 139.7 82.55 0)
+			(uuid "8d7c46fc-c4fa-4921-a3c3-227b3ecf9c71")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "nrf54l15_arduino"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 200.66 58.42)
+		(size 30.48 68.58)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 231 155 1.0000)
+		)
+		(uuid "b66acfeb-eda5-4e21-868f-83e8578f0b77")
+		(property "Sheetname" "Pin headers"
+			(at 200.66 57.7084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pin_headers.kicad_sch"
+			(at 200.66 127.5846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "A1" input
+			(at 200.66 71.12 180)
+			(uuid "25808562-edf0-4474-886f-f1403d41b7e9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "*D3" input
+			(at 200.66 93.98 180)
+			(uuid "b7d1a216-dae1-4c41-8297-3cdecf39d34a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D4" input
+			(at 200.66 96.52 180)
+			(uuid "748f3df0-b8ca-4bb1-bc6d-5dccb93f7c70")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "*D5" input
+			(at 200.66 99.06 180)
+			(uuid "24ca733b-13d6-4789-9b9f-31c4824873b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D12" input
+			(at 200.66 116.84 180)
+			(uuid "52562070-b296-4c48-94b0-2437a66363ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D2" input
+			(at 200.66 91.44 180)
+			(uuid "657318d6-cd28-418a-aaac-42e7171e3566")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D13" input
+			(at 200.66 119.38 180)
+			(uuid "dd6dbc9a-f189-4782-acfe-c1de0241e9f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "AREF" input
+			(at 200.66 60.96 180)
+			(uuid "d667aaed-d9b4-45fd-b3a5-5dcbf16c6804")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "~{RESET}" input
+			(at 200.66 124.46 180)
+			(uuid "74f59a63-b4ac-46c2-a60d-9e41c19e7aa4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "A3" input
+			(at 200.66 76.2 180)
+			(uuid "753da66a-244d-4535-82a6-9d332f409ab3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D7" input
+			(at 200.66 104.14 180)
+			(uuid "6c63af3f-22ef-4186-8082-35d998af0413")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "IOREF" input
+			(at 200.66 63.5 180)
+			(uuid "684bbd7e-c889-43b6-b154-e98ddaf74989")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "*D10" input
+			(at 200.66 111.76 180)
+			(uuid "ca8aaf0a-b32d-4a14-8d2f-110ba2bbae92")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "*D9" input
+			(at 200.66 109.22 180)
+			(uuid "37ccbcba-ec20-4660-9184-f10ee780c757")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "A0" input
+			(at 200.66 68.58 180)
+			(uuid "a0a5d779-90e3-40cd-8c4a-5913f0db3e38")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D8" input
+			(at 200.66 106.68 180)
+			(uuid "09170e9d-de11-40da-8983-af665215d4c6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "*D11" input
+			(at 200.66 114.3 180)
+			(uuid "e2b71186-a985-47d2-a894-aed70faab085")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "*D6" input
+			(at 200.66 101.6 180)
+			(uuid "d1cb16f0-25d7-4c17-82c6-bcfde60a0b4d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "A2" input
+			(at 200.66 73.66 180)
+			(uuid "947c9d66-6497-4cca-a545-5dea14e12353")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "A4{slash}SDA" input
+			(at 200.66 78.74 180)
+			(uuid "23099f91-bebb-44a6-b01e-7cdb8e3be8ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "A5{slash}SCL" input
+			(at 200.66 81.28 180)
+			(uuid "5eff07cd-0bcc-4ad3-8f24-442d2d3571ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D0{slash}RX" input
+			(at 200.66 86.36 180)
+			(uuid "452e5e96-01c0-4e0d-8c8d-2581fee3803f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "D1{slash}TX" input
+			(at 200.66 88.9 180)
+			(uuid "c91aaf2d-a551-489f-b8a7-2b215d3577da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "nrf54l15_arduino"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

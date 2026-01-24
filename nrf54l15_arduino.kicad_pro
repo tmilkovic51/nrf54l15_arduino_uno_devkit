@@ -648,20 +648,20 @@
       "Root"
     ],
     [
-      "565ec6a3-c9e0-41c0-a45d-ec6935e22fcc",
-      "MCU"
-    ],
-    [
-      "b66acfeb-eda5-4e21-868f-83e8578f0b77",
-      "Pin headers"
+      "1579d150-650a-4cf6-9a4e-90c43c67bc20",
+      "Power supply"
     ],
     [
       "5d8987a8-9036-41d6-9351-10a7d978f883",
       "Debugger"
     ],
     [
-      "1579d150-650a-4cf6-9a4e-90c43c67bc20",
-      "Power supply"
+      "565ec6a3-c9e0-41c0-a45d-ec6935e22fcc",
+      "MCU"
+    ],
+    [
+      "b66acfeb-eda5-4e21-868f-83e8578f0b77",
+      "Pin headers"
     ]
   ],
   "text_variables": {}

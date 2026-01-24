@@ -369,7 +369,7 @@
 		(instances
 			(project "nrf54l15_arduino"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(page "5")
+					(page "2")
 				)
 			)
 		)
@@ -691,7 +691,7 @@
 		(instances
 			(project "nrf54l15_arduino"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(page "2")
+					(page "4")
 				)
 			)
 		)
@@ -803,7 +803,7 @@
 		(instances
 			(project "nrf54l15_arduino"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(page "4")
+					(page "3")
 				)
 			)
 		)
@@ -1075,7 +1075,7 @@
 		(instances
 			(project "nrf54l15_arduino"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(page "3")
+					(page "5")
 				)
 			)
 		)

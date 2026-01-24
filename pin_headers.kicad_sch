@@ -2395,7 +2395,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000056d71773")
-		(property "Reference" "J1"
+		(property "Reference" "J7"
 			(at 50.8 38.1 0)
 			(effects
 				(font
@@ -2464,7 +2464,7 @@
 		(instances
 			(project "nrf54l15_arduino"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/b66acfeb-eda5-4e21-868f-83e8578f0b77"
-					(reference "J1")
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -2479,7 +2479,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000056d71aa9")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR080"
 			(at 43.18 39.37 0)
 			(effects
 				(font
@@ -2528,7 +2528,7 @@
 		(instances
 			(project "nrf54l15_arduino"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/b66acfeb-eda5-4e21-868f-83e8578f0b77"
-					(reference "#PWR03")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -2543,7 +2543,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000056d71d10")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR079"
 			(at 40.64 39.37 0)
 			(effects
 				(font
@@ -2592,7 +2592,7 @@
 		(instances
 			(project "nrf54l15_arduino"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/b66acfeb-eda5-4e21-868f-83e8578f0b77"
-					(reference "#PWR02")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -2607,7 +2607,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000056d721e6")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR081"
 			(at 43.18 67.31 0)
 			(effects
 				(font
@@ -2655,7 +2655,7 @@
 		(instances
 			(project "nrf54l15_arduino"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/b66acfeb-eda5-4e21-868f-83e8578f0b77"
-					(reference "#PWR04")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -2671,7 +2671,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000056d72368")
-		(property "Reference" "J2"
+		(property "Reference" "J9"
 			(at 85.09 33.02 0)
 			(effects
 				(font
@@ -2746,7 +2746,7 @@
 		(instances
 			(project "nrf54l15_arduino"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/b66acfeb-eda5-4e21-868f-83e8578f0b77"
-					(reference "J2")
+					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -2761,7 +2761,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000056d72a3d")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR082"
 			(at 92.71 67.31 0)
 			(effects
 				(font
@@ -2809,7 +2809,7 @@
 		(instances
 			(project "nrf54l15_arduino"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/b66acfeb-eda5-4e21-868f-83e8578f0b77"
-					(reference "#PWR05")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -2824,7 +2824,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000056d72f1c")
-		(property "Reference" "J3"
+		(property "Reference" "J8"
 			(at 50.8 66.04 0)
 			(effects
 				(font
@@ -2888,7 +2888,7 @@
 		(instances
 			(project "nrf54l15_arduino"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/b66acfeb-eda5-4e21-868f-83e8578f0b77"
-					(reference "J3")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -2904,7 +2904,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000056d734d0")
-		(property "Reference" "J4"
+		(property "Reference" "J10"
 			(at 85.09 66.04 0)
 			(effects
 				(font
@@ -2973,7 +2973,7 @@
 		(instances
 			(project "nrf54l15_arduino"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/b66acfeb-eda5-4e21-868f-83e8578f0b77"
-					(reference "J4")
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -3180,7 +3180,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "5ca20c89-dc15-4322-ac65-caf5d0f5fcce")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR078"
 			(at 38.1 39.37 0)
 			(effects
 				(font
@@ -3231,7 +3231,7 @@
 		(instances
 			(project "nrf54l15_arduino"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/b66acfeb-eda5-4e21-868f-83e8578f0b77"
-					(reference "#PWR01")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)

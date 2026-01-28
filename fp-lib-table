@@ -2,4 +2,5 @@
   (version 7)
   (lib (name "Arduino_MountingHole")(type "KiCad")(uri "${KIPRJMOD}/libraries/custom/footprints/Arduino_MountingHole.pretty")(options "")(descr ""))
   (lib (name "LED_custom")(type "KiCad")(uri "${KIPRJMOD}/libraries/custom/footprints/LED_custom.pretty")(options "")(descr ""))
+  (lib (name "TestPoint_custom")(type "KiCad")(uri "${KIPRJMOD}/libraries/custom/footprints/TestPoint_custom.pretty")(options "")(descr ""))
 )
